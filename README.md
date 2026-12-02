@@ -23,7 +23,7 @@ Building scalable backend services, secure REST APIs, and responsive web & mobil
 | Project | Stack | Highlights |
 | :--- | :--- | :--- |
 | [**springboot-jwt-rbac-api**](https://github.com/GokulRaj-19/springboot-jwt-rbac-api) | Java 17 · Spring Boot 3 · Spring Security · PostgreSQL · Docker | Production-ready REST API with JWT authentication, Role-Based Access Control (`USER` / `ADMIN`), OpenAPI/Swagger UI, and JUnit 5 / MockMvc tests. |
-| [**KinderPay**](https://github.com/GokulRaj-19/KinderPay) | Python · Flask · SQLite · JavaScript · HTML/CSS | Kindergarten fee management & parent portal with role-based auth, fee ledger tracking, and automated receipt generation. |
+| [**Notifi-Reminder-System**](https://github.com/GokulRaj-19/Notifi-Reminder-System) | Python · Flask · SQLite · JavaScript · HTML/CSS | Fee management & reminder portal with role-based auth, fee ledger tracking, and automated reminder workflows. |
 | [**gokulraj-portfolio**](https://github.com/GokulRaj-19/gokulraj-portfolio) | HTML5 · Tailwind CSS · JavaScript · Vercel | Interactive developer portfolio featuring system architecture views and downloadable resume. |
 
 ---
